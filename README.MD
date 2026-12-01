@@ -5,6 +5,8 @@ drawio failus var atvērt izmantojot http://draw.io vietni vai Visual Studio Cod
 ## Tēmas
 ### 1. Semestris
 1.,2.,3.,4.,5. - Pitona pamati  
-6. - Kontroldarbs
-7. - Funkcijas
-8. - Funkcijas, Vārdnīcas
+6. - Kontroldarbs  
+7. - Funkcijas  
+8. - Funkcijas, vārdnīcas  
+9. - Vārdnīcas  
+10. - Kontroldarbs  
